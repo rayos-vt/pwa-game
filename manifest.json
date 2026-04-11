@@ -1,0 +1,35 @@
+{
+  "short_name": "Adult Game",
+  "name": "Adult Game Web App",
+  "start_url": ".",
+  "display": "fullscreeen",
+  "theme_color": "black",
+  "background_color": "white",
+
+  "icons": [
+     {
+        "src": "/icons/512.png",
+        "type": "image/png",
+        "sizes": "512x512"
+     },
+     {
+        "src": "/icons/1024.png",
+        "type": "image/png",
+        "sizes": "1024x1024"
+     },
+     {
+        "src": "/icons/512-maskable.png",
+        "type": "image/png",
+        "sizes": "512x512",
+        "purpose": "maskable"
+     },
+  ],
+  "lang": "en-US",
+  "dir": "auto",
+  "orientation": "landscape",
+  
+  "description": "",
+  "screenshots": [],
+  "categories": "games",
+  "iarc_rating_id": "18+"
+}
